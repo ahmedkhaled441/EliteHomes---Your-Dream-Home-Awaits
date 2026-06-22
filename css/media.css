@@ -1,0 +1,90 @@
+@media screen and (max-width: 992px) {
+  .navbar {
+    padding: 24px;
+  }
+  .navbar .nav-item {
+    padding: 0;
+  }
+  nav .nav-link {
+    padding: 12px !important;
+    margin-bottom: 8px;
+    border-radius: 12px;
+  }
+  nav .nav-link.active::before,
+  nav .nav-link:hover::before {
+    width: 0;
+  }
+  nav .nav-link.active {
+    font-weight: 500;
+    color: #314158 !important;
+  }
+  nav .nav-link:hover {
+    background-color: #f5f3ff;
+    color: var(--violate-600);
+  }
+  .navbar .dropdown-menu {
+    height: 400px;
+    overflow: auto;
+    box-shadow: none !important;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .navbar .dropdown-menu {
+    width: 90vw !important;
+
+    margin-top: -12px !important;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .navbar .dropdown-menu {
+    width: 80vw !important;
+  }
+}
+@media screen and (min-width: 1500px) {
+  .navbar .dropdown-menu {
+    width: 68vw !important;
+  }
+}
+@media screen and (min-width: 992px) {
+  #hero {
+    padding: 80px 0px 0px 0px;
+  }
+  .hero-search-content .search-filters {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+  }
+  .hero-search-content .search-filters .box-content:first-child {
+    grid-column: span 2;
+  }
+  .rooms-info-content > div {
+    width: calc((100% - 48px) / 4);
+  }
+}
+@media screen and (max-width: 991px) {
+  .hero-stats .stat-box {
+    width: calc((100% - 24px) / 2);
+  }
+  .hero-content .hero-text h1 {
+    font-size: 48px;
+    line-height: 60px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .section-title h2 {
+    font-size: 36px;
+    line-height: 40px;
+  }
+}
+@media screen and (max-width: 992px) {
+  .section-title h2 {
+    font-size: 30px;
+    line-height: 36px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .contact-us .contact-social-icons a {
+    width: 48px;
+    height: 48px;
+  }
+}
